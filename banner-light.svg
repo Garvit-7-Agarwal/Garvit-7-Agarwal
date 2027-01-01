@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="Garvit Agarwal. AI/ML and Agentic AI builder. Learn by implementing. Experiment. Ship things that run.">
+  <style>
+    .tw { animation: tw 4s ease-in-out infinite; }
+    .t1 { animation-delay: -1.3s; } .t2 { animation-delay: -2.6s; }
+    @keyframes tw { 0%,100% { opacity: .15 } 50% { opacity: .82 } }
+    .orbit-cw { animation: spin 16s linear infinite; transform-origin: 945px 192px; }
+    .orbit-ccw { animation: spin 26s linear infinite reverse; transform-origin: 945px 192px; }
+    @keyframes spin { to { transform: rotate(360deg) } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.85); opacity: .75 } 100% { transform: scale(1.75); opacity: 0 } }
+    .packet { animation: fly 9s linear infinite; }
+    @keyframes fly { 0% { transform: translate(-60px, 35px); opacity: 0 } 10% { opacity: 1 } 75% { opacity: 1 } 90%,100% { transform: translate(420px, -210px); opacity: 0 } }
+    .caret { animation: blink 1.1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0 } }
+    @media (prefers-reduced-motion: reduce) { .tw,.orbit-cw,.orbit-ccw,.pulse,.packet,.caret { animation: none } }
+  </style>
+  <rect width="1200" height="360" fill="#f7f3ec"/>
+  <g>
+    <circle class="tw t1" cx="1083.6" cy="169.7" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="748.1" cy="267.9" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t0" cx="753.3" cy="208.6" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t1" cx="1129.8" cy="226.2" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t2" cx="740.4" cy="279.5" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t1" cx="305.8" cy="39.0" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t1" cx="365.3" cy="31.4" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1167.3" cy="328.7" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t1" cx="836.9" cy="124.6" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t2" cx="614.7" cy="38.9" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t1" cx="470.6" cy="317.4" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t2" cx="273.4" cy="308.1" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t0" cx="565.8" cy="324.1" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t2" cx="1082.0" cy="70.4" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1153.2" cy="260.9" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t1" cx="763.8" cy="65.0" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t2" cx="1158.7" cy="30.1" r="1.2" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1167.6" cy="35.9" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t2" cx="761.7" cy="60.1" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t1" cx="910.9" cy="128.7" r="1.2" fill="#1c1f24"/>
+    <circle class="tw t2" cx="470.2" cy="52.3" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="694.3" cy="102.9" r="1.2" fill="#1c1f24"/>
+    <circle class="tw t2" cx="1123.4" cy="175.1" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1017.8" cy="84.8" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t2" cx="725.9" cy="247.6" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="872.9" cy="312.1" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t1" cx="813.2" cy="146.5" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t2" cx="718.0" cy="156.4" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1061.5" cy="177.3" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t1" cx="1089.3" cy="323.2" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1001.7" cy="214.3" r="1.2" fill="#1c1f24"/>
+    <circle class="tw t2" cx="883.8" cy="50.7" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t0" cx="538.1" cy="48.1" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t2" cx="1139.3" cy="57.7" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t0" cx="1045.7" cy="324.1" r="1.0" fill="#1c1f24"/>
+    <circle class="tw t1" cx="702.5" cy="307.1" r="1.5" fill="#1c1f24"/>
+    <circle class="tw t2" cx="1067.6" cy="240.3" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t2" cx="393.6" cy="329.8" r="0.8" fill="#1c1f24"/>
+    <circle class="tw t1" cx="80.7" cy="310.9" r="1.0" fill="#1c1f24"/>
+  </g>
+
+  <!-- hairline frame with diamond corners -->
+  <rect x="18" y="18" width="1164" height="324" fill="none" stroke="#1c1f24" stroke-opacity=".18"/>
+  <path d="M18 13L23 18L18 23L13 18Z" fill="#b87a12"/> <path d="M1182 13L1187 18L1182 23L1177 18Z" fill="#b87a12"/> <path d="M18 337L23 342L18 347L13 342Z" fill="#b87a12"/> <path d="M1182 337L1187 342L1182 347L1177 342Z" fill="#b87a12"/>
+
+  <!-- left copy -->
+  <text x="64" y="88" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="15" letter-spacing="2.5" fill="#1f8796">GA / 001   AI/ML + AGENTIC AI BUILDER</text>
+  <text x="60" y="176" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="82" font-weight="700" letter-spacing="-2" fill="#1c1f24">Garvit Agarwal</text>
+  <text x="64" y="224" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="22" fill="#5d6168">Learn by implementing. Experiment. Ship things that run.<tspan class="caret" fill="#b87a12"> _</tspan></text>
+  <line x1="64" y1="258" x2="650" y2="258" stroke="#1c1f24" stroke-opacity=".18"/>
+  <text x="64" y="292" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="14" letter-spacing="1" fill="#5d6168">LNMIIT Jaipur  <tspan fill="#b87a12">&#9670;</tspan>  Mentox AI Bootcamp  <tspan fill="#b87a12">&#9670;</tspan>  @theaitoday</text>
+  <text x="1136" y="62" text-anchor="end" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="12" letter-spacing="2" fill="#b87a12">TRANSMISSION: NAMASTE</text>
+
+  <!-- right motif: orbital autonomous agent core -->
+  <circle cx="945" cy="192" r="114" fill="none" stroke="#1c1f24" stroke-opacity=".14" stroke-dasharray="2 7"/>
+  <circle cx="945" cy="192" r="82" fill="none" stroke="#1f8796" stroke-opacity=".24" stroke-dasharray="6 6"/>
+  <circle cx="945" cy="192" r="50" fill="none" stroke="#1c1f24" stroke-opacity=".22"/>
+  <line x1="817" y1="192" x2="1073" y2="192" stroke="#1c1f24" stroke-opacity=".1"/>
+  <line x1="945" y1="74" x2="945" y2="310" stroke="#1c1f24" stroke-opacity=".1"/>
+
+  <g class="orbit-cw">
+    <circle cx="1059" cy="192" r="5" fill="#1f8796"/>
+    <circle cx="831" cy="192" r="3.5" fill="#b87a12"/>
+    <rect x="1047" y="180" width="24" height="24" rx="12" fill="none" stroke="#1f8796" stroke-opacity=".35"/>
+  </g>
+  <g class="orbit-ccw">
+    <path d="M945 104L951 110L945 116L939 110Z" fill="#2e7d52"/>
+    <circle cx="945" cy="274" r="4.5" fill="#b87a12"/>
+  </g>
+
+  <circle class="pulse" cx="945" cy="192" r="38" fill="none" stroke="#1f8796" stroke-width="1.4"/>
+  <rect x="903" y="150" width="84" height="84" rx="18" fill="#eae4d9" stroke="#1f8796" stroke-opacity=".65" stroke-width="1.5"/>
+  <text x="945" y="194" text-anchor="middle" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="18" font-weight="700" letter-spacing="2" fill="#1c1f24">AGENT</text>
+  <text x="945" y="213" text-anchor="middle" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10" letter-spacing="1.6" fill="#1f8796">24/7 &#9670; $0</text>
+
+  <!-- diagonal telemetry signal -->
+  <g class="packet">
+    <g transform="translate(730 300) rotate(-27)">
+      <path d="M-18 0 H8" stroke="#b87a12" stroke-width="1.6" stroke-opacity=".55"/>
+      <path d="M12 0 L4 -4 L6 0 L4 4Z" fill="#b87a12"/>
+    </g>
+  </g>
+
+  <text x="945" y="330" text-anchor="middle" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" letter-spacing="1.8" fill="#5d6168">AUTONOMOUS PIPELINES  &#9670;  MULTI-AGENT SYSTEMS</text>
+</svg>

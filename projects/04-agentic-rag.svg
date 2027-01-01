@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-label="Agentic AI RAG. Multi-PDF semantic search with Gemini embeddings &amp; FAISS, DuckDuckGo web fallback, automated verification, and cited answers.">
+  <style>
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s ease-out .2s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20 } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.9s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.7); opacity: .9 } 100% { transform: scale(2.4); opacity: 0 } }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1 } }
+    .bar { transform-box: fill-box; transform-origin: center; animation: bar 1.8s ease-in-out infinite alternate; }
+    @keyframes bar { from { transform: scaleY(.55) } to { transform: scaleY(1.1) } }
+    @media (prefers-reduced-motion: reduce) {
+      .draw,.flow,.pulse,.fade,.bar { animation: none; stroke-dashoffset: 0; opacity: 1 }
+    }
+</style>
+  <rect width="600" height="330" fill="#1d2025"/>
+  <text x="28" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#4fb3c2" text-anchor="start" letter-spacing="1.8">SELF-CORRECTING PDF Q&amp;A</text>
+  <text x="28" y="72" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" fill="#ece8e0" text-anchor="start" font-weight="700" letter-spacing="-.5">Agentic AI RAG</text>
+  <text x="572" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#e3a83f" text-anchor="end" letter-spacing="1.4">LANGCHAIN · FAISS</text>
+  <rect x="38" y="120" width="54" height="64" fill="#252932" stroke="#5b6068"/>
+  <rect x="32" y="114" width="54" height="64" fill="#252932" stroke="#ece8e0" stroke-opacity=".5"/>
+  <line x1="42" y1="130" x2="74" y2="130" stroke="#5b6068" stroke-width="2"/>
+  <line x1="42" y1="141" x2="76" y2="141" stroke="#4fb3c2" stroke-width="2"/>
+  <line x1="42" y1="152" x2="68" y2="152" stroke="#5b6068" stroke-width="2"/>
+  <text x="59" y="198" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="9.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">PDFS</text>
+  <rect x="130" y="114" width="76" height="64" fill="#252932" stroke="#5b6068"/>
+  <circle cx="150" cy="132" r="3" fill="#5b6068"/><circle cx="172" cy="126" r="3" fill="#5b6068"/>
+  <circle cx="158" cy="150" r="4" fill="#4fb3c2"/><circle cx="182" cy="146" r="4" fill="#4fb3c2"/>
+  <circle cx="146" cy="166" r="3" fill="#5b6068"/><circle cx="174" cy="166" r="3" fill="#5b6068"/>
+  <text x="168" y="198" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="9.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">FAISS</text>
+  <rect x="246" y="122" width="98" height="48" fill="#252932" stroke="#5b6068"/>
+  <text x="295" y="145" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#ece8e0" text-anchor="middle" letter-spacing="1.4">GEMINI</text>
+  <text x="295" y="160" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >answer gen</text>
+  <path d="M418 120L452 148L418 176L384 148Z" fill="#252932" stroke="#e3a83f" stroke-width="1.4"/>
+  <text x="418" y="152" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="9.5" fill="#e3a83f" text-anchor="middle" letter-spacing="1.0">CHECK</text>
+  <rect x="490" y="126" width="80" height="44" fill="#252932" stroke="#6cbf8a" stroke-width="1.4"/>
+  <text x="530" y="146" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10" fill="#6cbf8a" text-anchor="middle" letter-spacing="1.2">CITED</text>
+  <text x="530" y="160" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >verified</text>
+  <path class="draw" d="M86 146 H130 M206 146 H246 M344 146 H384 M452 146 H490" stroke="#5b6068" stroke-width="1.4" fill="none"/>
+  <circle r="3.5" fill="#6cbf8a"><animateMotion dur="3.8s" begin="0s" repeatCount="indefinite" path="M86 146 H490"/></circle>
+  <path class="flow" d="M418 176 V220 H295 V176" stroke="#e3a83f" stroke-opacity=".8" fill="none"/>
+  <path d="M290 177 L295 170 L300 177Z" fill="#e3a83f"/>
+  <rect x="308" y="209" width="96" height="22" fill="#1d2025" stroke="#e3a83f" stroke-opacity=".7"/>
+  <text x="356" y="224" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#e3a83f" text-anchor="middle" letter-spacing="0.9">WEB SEARCH</text>
+  <text x="428" y="200" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.5" fill="#e3a83f" text-anchor="start" >unsupported</text>
+  <text x="28" y="284" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >Multi-PDF semantic search with Gemini embeddings &amp; FAISS, DuckDuckGo</text>
+  <text x="28" y="305" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >web fallback, automated verification, and cited answers.</text>
+</svg>

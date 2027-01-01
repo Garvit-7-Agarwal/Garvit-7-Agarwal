@@ -1,0 +1,40 @@
+name: Generate GitHub Contributions Snake
+
+on:
+  schedule:
+    - cron: "0 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [".github/workflows/generate-snake.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry-commit
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Generate snake SVGs
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            github-snake.svg?palette=github-light&color_snake=#1f8796&color_dots=#ebedf0,#cce8ec,#8ccdd7,#4fb3c2,#1f8796
+            github-snake-dark.svg?palette=github-dark&color_snake=#e3a83f&color_dots=#1d2025,#26383e,#2e5c66,#3d8996,#4fb3c2
+
+      - name: Commit and push generated SVGs (if changed)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-snake.svg github-snake-dark.svg
+          git diff --staged --quiet || (git commit -m "chore: update GitHub contributions snake" && git pull --rebase && git push origin HEAD:main)

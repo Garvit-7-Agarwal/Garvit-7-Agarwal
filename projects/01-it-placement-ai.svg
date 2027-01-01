@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-label="IT Placement AI. Zero-cost 24/7 pipeline rendering Remotion + Three.js interview Reels and publishing 25+ videos directly to @theaitoday.">
+  <style>
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s ease-out .2s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20 } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.9s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.7); opacity: .9 } 100% { transform: scale(2.4); opacity: 0 } }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1 } }
+    .bar { transform-box: fill-box; transform-origin: center; animation: bar 1.8s ease-in-out infinite alternate; }
+    @keyframes bar { from { transform: scaleY(.55) } to { transform: scaleY(1.1) } }
+    @media (prefers-reduced-motion: reduce) {
+      .draw,.flow,.pulse,.fade,.bar { animation: none; stroke-dashoffset: 0; opacity: 1 }
+    }
+</style>
+  <rect width="600" height="330" fill="#1d2025"/>
+  <text x="28" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#4fb3c2" text-anchor="start" letter-spacing="1.8">AUTONOMOUS 3D &amp; REELS PLATFORM</text>
+  <text x="28" y="72" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" fill="#ece8e0" text-anchor="start" font-weight="700" letter-spacing="-.5">IT Placement AI</text>
+  <text x="572" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#e3a83f" text-anchor="end" letter-spacing="1.4">$0/MO · 25+ REELS</text>
+  <path class="draw" d="M48 142 H520" stroke="#5b6068" stroke-width="1.5" fill="none"/>
+  <path class="fade" style="animation-delay:0.15s" d="M48 135L55 142L48 149L41 142Z" fill="#4fb3c2"/>
+  <text x="48" y="124" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">TOPICS</text>
+  <path class="fade" style="animation-delay:0.35s" d="M166 135L173 142L166 149L159 142Z" fill="#ece8e0"/>
+  <text x="166" y="124" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">SCRIPT</text>
+  <path class="fade" style="animation-delay:0.55s" d="M284 135L291 142L284 149L277 142Z" fill="#ece8e0"/>
+  <text x="284" y="124" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">RENDER</text>
+  <path class="fade" style="animation-delay:0.75s" d="M402 135L409 142L402 149L395 142Z" fill="#4fb3c2"/>
+  <text x="402" y="124" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">PUBLISH</text>
+  <path class="fade" style="animation-delay:0.95s" d="M520 135L527 142L520 149L513 142Z" fill="#e3a83f"/>
+  <text x="520" y="124" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">INSIGHTS</text>
+  <circle class="pulse" cx="402" cy="142" r="9" fill="none" stroke="#4fb3c2"/>
+  <rect x="226" y="160" width="54" height="20" fill="#252932" stroke="#5b6068"/>
+  <text x="253" y="174" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.5" fill="#ece8e0" text-anchor="middle" >REMOTION</text>
+  <rect x="288" y="160" width="54" height="20" fill="#252932" stroke="#5b6068"/>
+  <text x="315" y="174" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.5" fill="#ece8e0" text-anchor="middle" >THREE.JS</text>
+  <path class="flow" d="M520 152 V204 H48 V152" stroke="#e3a83f" stroke-opacity=".75" fill="none"/>
+  <text x="284.0" y="224" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#e3a83f" text-anchor="middle" >Meta Insights reprioritizes 6 CS categories · 5x/day</text>
+  <circle r="4" fill="#4fb3c2"><animateMotion dur="5.2s" begin="0s" repeatCount="indefinite" path="M48 142 H520 V204 H48 V142"/></circle>
+  <text x="28" y="284" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >Zero-cost 24/7 pipeline rendering Remotion + Three.js interview Reels</text>
+  <text x="28" y="305" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >and publishing 25+ videos directly to @theaitoday.</text>
+</svg>

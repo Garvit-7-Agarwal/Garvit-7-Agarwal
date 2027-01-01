@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 330" width="600" height="330" role="img" aria-label="Animal Story Studio. Generates bilingual animated stories locally with FastAPI, OpenCV, Pillow, and Edge TTS, then uploads and adapts from retention.">
+  <style>
+    .draw { stroke-dasharray: 1000; stroke-dashoffset: 1000; animation: draw 2.4s ease-out .2s forwards; }
+    @keyframes draw { to { stroke-dashoffset: 0 } }
+    .flow { stroke-dasharray: 4 6; animation: flow 1.2s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -20 } }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 1.9s ease-out infinite; }
+    @keyframes pulse { 0% { transform: scale(.7); opacity: .9 } 100% { transform: scale(2.4); opacity: 0 } }
+    .fade { opacity: 0; animation: fade .6s ease-out forwards; }
+    @keyframes fade { to { opacity: 1 } }
+    .bar { transform-box: fill-box; transform-origin: center; animation: bar 1.8s ease-in-out infinite alternate; }
+    @keyframes bar { from { transform: scaleY(.55) } to { transform: scaleY(1.1) } }
+    @media (prefers-reduced-motion: reduce) {
+      .draw,.flow,.pulse,.fade,.bar { animation: none; stroke-dashoffset: 0; opacity: 1 }
+    }
+</style>
+  <rect width="600" height="330" fill="#1d2025"/>
+  <text x="28" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#6cbf8a" text-anchor="start" letter-spacing="1.8">ZERO-BUDGET YOUTUBE SHORTS STUDIO</text>
+  <text x="28" y="72" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="32" fill="#ece8e0" text-anchor="start" font-weight="700" letter-spacing="-.5">Animal Story Studio</text>
+  <text x="572" y="38" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="11" fill="#e3a83f" text-anchor="end" letter-spacing="1.4">₹0 API SPEND</text>
+  <rect x="34" y="108" width="122" height="48" fill="#252932" stroke="#5b6068"/>
+  <text x="95" y="129" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#ece8e0" text-anchor="middle" letter-spacing="1.4">STORY</text>
+  <text x="95" y="145" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >Ollama / Gemini</text>
+  <path class="flow" d="M156 132 H170" stroke="#ece8e0" stroke-opacity=".6" fill="none"/>
+  <rect x="170" y="108" width="122" height="48" fill="#252932" stroke="#5b6068"/>
+  <text x="231" y="129" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#e3a83f" text-anchor="middle" letter-spacing="1.4">FRAMES</text>
+  <text x="231" y="145" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >Blender · 2.5D</text>
+  <path class="flow" d="M292 132 H306" stroke="#ece8e0" stroke-opacity=".6" fill="none"/>
+  <rect x="306" y="108" width="122" height="48" fill="#252932" stroke="#5b6068"/>
+  <text x="367" y="129" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#4fb3c2" text-anchor="middle" letter-spacing="1.4">VOICE</text>
+  <text x="367" y="145" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >Edge / Piper TTS</text>
+  <path class="flow" d="M428 132 H442" stroke="#ece8e0" stroke-opacity=".6" fill="none"/>
+  <rect x="442" y="108" width="122" height="48" fill="#252932" stroke="#6cbf8a"/>
+  <text x="503" y="129" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="10.5" fill="#6cbf8a" text-anchor="middle" letter-spacing="1.4">UPLOAD</text>
+  <text x="503" y="145" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.8" fill="#a3a7ae" text-anchor="middle" >YT OAuth 2.0</text>
+  <rect x="34" y="176" width="394" height="62" fill="#252932" stroke="#5b6068"/>
+  <rect class="bar" style="animation-delay:0.00s" x="48.0" y="203.0" width="5.5" height="8" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.08s" x="63.5" y="200.0" width="5.5" height="14" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.16s" x="79.0" y="202.0" width="5.5" height="10" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.24s" x="94.5" y="197.0" width="5.5" height="20" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.32s" x="110.0" y="194.0" width="5.5" height="26" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.40s" x="125.5" y="198.5" width="5.5" height="17" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.48s" x="141.0" y="201.0" width="5.5" height="12" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.56s" x="156.5" y="195.5" width="5.5" height="23" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.64s" x="172.0" y="193.0" width="5.5" height="28" rx="2.5" fill="#4fb3c2" fill-opacity="0.9"/>
+  <rect class="bar" style="animation-delay:0.72s" x="187.5" y="198.0" width="5.5" height="18" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.80s" x="203.0" y="201.5" width="5.5" height="11" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.88s" x="218.5" y="196.0" width="5.5" height="22" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:0.96s" x="234.0" y="194.0" width="5.5" height="26" rx="2.5" fill="#4fb3c2" fill-opacity="0.9"/>
+  <rect class="bar" style="animation-delay:1.04s" x="249.5" y="199.0" width="5.5" height="16" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.12s" x="265.0" y="201.0" width="5.5" height="12" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.20s" x="280.5" y="195.0" width="5.5" height="24" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.28s" x="296.0" y="197.0" width="5.5" height="20" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.36s" x="311.5" y="200.0" width="5.5" height="14" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.44s" x="327.0" y="196.0" width="5.5" height="22" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.52s" x="342.5" y="198.5" width="5.5" height="17" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.60s" x="358.0" y="201.5" width="5.5" height="11" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.68s" x="373.5" y="198.0" width="5.5" height="18" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.76s" x="389.0" y="200.0" width="5.5" height="14" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <rect class="bar" style="animation-delay:1.84s" x="404.5" y="202.0" width="5.5" height="10" rx="2.5" fill="#ece8e0" fill-opacity="0.45"/>
+  <text x="418" y="232" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.5" fill="#a3a7ae" text-anchor="end" >1080x1920 · 24 FPS</text>
+  <rect x="442" y="176" width="122" height="62" fill="#252932" stroke="#6cbf8a" stroke-opacity=".7"/>
+  <text x="503" y="210" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="28" fill="#6cbf8a" text-anchor="middle" font-weight="700">₹0</text>
+  <text x="503" y="227" font-family="'IBM Plex Mono',Consolas,'SFMono-Regular',Menlo,monospace" font-size="8.5" fill="#a3a7ae" text-anchor="middle" letter-spacing="1.2">API BUDGET</text>
+  <text x="28" y="284" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >Generates bilingual animated stories locally with FastAPI, OpenCV,</text>
+  <text x="28" y="305" font-family="'Schibsted Grotesk','Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#ece8e0" text-anchor="start" >Pillow, and Edge TTS, then uploads and adapts from retention.</text>
+</svg>
