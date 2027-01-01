@@ -1,95 +1,52 @@
-<h1 align="left">नमस्ते 🙏</h1>
+<p align="center">
+  <img src="assets/header.svg?v=1" width="100%" alt="Garvit Agarwal — builds AI agents that run on their own. AI/ML and Agentic AI builder at LNMIIT Jaipur." />
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.instagram.com/theaitoday/">@theaitoday</a> &nbsp;·&nbsp;
+  <a href="https://ai-media-brand-dashboard.onrender.com">live dashboard</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Garvit-7-Agarwal/auto_reel_workflow">auto_reel_workflow</a> &nbsp;·&nbsp;
+  <a href="https://github.com/Garvit-7-Agarwal/FetchAI_Project">india intel agent</a>
+</p>
 
-# Garvit Agarwal
+I build autonomous AI workflows and agentic systems — from a `$0/month`, 24/7 pipeline that discovers technical interview questions, renders 3D/Remotion Reels, and publishes them to Instagram, to multi-agent platforms and self-correcting RAG apps. I study at The LNM Institute of Information Technology (LNMIIT), Jaipur, where I completed the Mentox AI Bootcamp while sharpening core machine learning fundamentals and practicing competitive programming and DSA in C++.
 
-### AI/ML & Agentic AI Builder · LNMIIT
+<img src="assets/divider.svg?v=1" width="100%" />
 
-[![Instagram](https://img.shields.io/badge/Instagram-%40theaitoday-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/theaitoday/)
-[![Live Dashboard](https://img.shields.io/badge/Live_Demo-IT_Placement_AI-7AA2F7?style=for-the-badge&logo=render&logoColor=white)](https://ai-media-brand-dashboard.onrender.com)
+### Featured
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=7AA2F7&center=true&vCenter=true&width=600&lines=Agentic+AI+%26+GenAI+Builder;Autonomous+Pipelines+%26+LLMs;ML+%26+Competitive+Programming)](https://git.io/typing-svg)
-
-</div>
-
----
-
-## 🎓 About Me
-
-Engineering student at **The LNM Institute of Information Technology (LNMIIT), Jaipur**.
-
-I build **end-to-end AI systems and autonomous workflows** — from **self-correcting Agentic RAG apps** and **multi-agent platforms** to **$0/month cloud pipelines** that discover topics, write scripts, render videos, and publish automatically. Alongside **Generative AI** (LangChain, LangGraph, Gemini, Fetch.ai uAgents), I'm strengthening my foundations in **Machine Learning**, **Data Structures & Algorithms**, and **Competitive Programming** in C++ and Python.
-
-- 🔭 **Building:** Autonomous AI media & interview-prep pipelines with Remotion, Three.js & FastAPI
-- 🌱 **Exploring:** Multi-agent orchestration (LangGraph, Fetch.ai), Agentic RAG & core ML fundamentals
-- 🧩 **Practicing:** Competitive Programming & DSA in C++
-- ⚡ **Motto:** *Learn by implementing, experimenting, and building.*
-
-## 🏆 Highlights
-
-| | |
-|:---|:---|
-| **Autonomous Systems** | Built a **$0/mo, 24/7** cloud Reels pipeline publishing **25+ Reels** on [@theaitoday](https://www.instagram.com/theaitoday/) |
-| **Multi-Agent Hackathon** | [India Intel Agent](https://github.com/Garvit-7-Agarwal/FetchAI_Project) — live dual-agent platform on Fetch.ai Agentverse & ASI:One |
-| **AI / ML Journey** | Completed **Mentox AI Bootcamp** at LNMIIT · documenting [100 Days of ML](https://github.com/Garvit-7-Agarwal/100-Days-of-Machine-Learning-) & [LangChain](https://github.com/Garvit-7-Agarwal/COMPLETE-LANGCHAIN) |
-
-## 🚀 Projects
-
-- **[IT Placement AI](https://github.com/Garvit-7-Agarwal/auto_reel_workflow)**: **$0/month**, 24/7 autonomous interview-prep Reels platform across 6 CS categories · dual video engines (**Remotion** + **3D Three.js**) · triple-redundant scheduling (Render daemon, UptimeRobot, GitHub Actions) · **23 pytest tests** · Meta Graph API publishing to `@theaitoday` · [Live dashboard](https://ai-media-brand-dashboard.onrender.com)
-- **[India Intel Agent](https://github.com/Garvit-7-Agarwal/FetchAI_Project)**: Multi-agent educational & travel intelligence platform on **Agentverse / ASI:One** · supervisor + transit subagent communicating via **Fetch.ai uAgents ACP** · **LangGraph + Gemini 2.5 Flash** · native interactive Form/Review/Carousel cards, live forex & weather, and ASI/FET micropayment tiers
-- **[Autonomous Animal Story Studio](https://github.com/Garvit-7-Agarwal/animal-story-automation)**: Zero-budget (`₹0`) YouTube Shorts studio · Ollama / Gemini story synthesis · Blender 3D / procedural 2.5D animation (Pillow + OpenCV + FFmpeg) · **FastAPI** + SQLite + APScheduler + YouTube Data & Analytics OAuth 2.0
-- **[Agentic AI RAG](https://github.com/Garvit-7-Agarwal/Gen-AI-Project)**: Self-correcting PDF Q&A app with **LangChain, Google Gemini & FAISS** · optional DuckDuckGo web fallback · automated answer verification & regeneration with source attribution · **Streamlit** UI
-
-## 🛠️ Tech Stack
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%" valign="top">
-        <b>Languages & ML</b>
-        <br><br>
-        <img src="assets/tech/languages.svg" alt="Python, C++, TypeScript, NumPy" />
-      </td>
-      <td align="center" width="33%" valign="top">
-        <b>GenAI & Backend</b>
-        <br><br>
-        <img src="assets/tech/genai.svg" alt="LangChain, LangGraph, FastAPI, Streamlit" />
-      </td>
-      <td align="center" width="33%" valign="top">
-        <b>Tools & Deployment</b>
-        <br><br>
-        <img src="assets/tech/tools.svg" alt="Git, GitHub, Docker, Render" />
-      </td>
-    </tr>
-  </table>
-  <p><sub>Also working with: <b>scikit-learn</b> · <b>Pandas</b> · <b>OpenCV</b> · <b>FAISS</b> · <b>Gemini API</b> · <b>Fetch.ai uAgents</b> · <b>Remotion</b> · <b>Three.js</b> · <b>Supabase</b> · <b>SQLAlchemy</b></sub></p>
-</div>
-
-## 📊 GitHub Statistics
-
-<table align="center" width="100%">
-  <tr>
-    <td align="center" width="55%">
-      <img src="https://github-stats-extended.vercel.app/api?username=Garvit-7-Agarwal&show_icons=true&include_all_commits=true&hide=issues&bg_color=1A1B27&title_color=7AA2F7&icon_color=BB9AF7&text_color=C0CAF5&border_color=2A2E42" alt="Garvit's GitHub stats" height="180" />
-    </td>
-    <td align="center" width="45%">
-      <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=Garvit-7-Agarwal&layout=compact&langs_count=6&bg_color=1A1B27&title_color=7AA2F7&text_color=C0CAF5&border_color=2A2E42" alt="Garvit's most used languages" height="180" />
-    </td>
-  </tr>
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Garvit-7-Agarwal/auto_reel_workflow"><img src="assets/projects/01-it-placement-ai.svg?v=1" width="100%" alt="IT Placement AI — autonomous 3D and Reels interview platform" /></a><br/><b>25+ live Reels</b> · Render + UptimeRobot + GH Actions · <a href="https://ai-media-brand-dashboard.onrender.com">dashboard →</a> · <a href="https://github.com/Garvit-7-Agarwal/auto_reel_workflow">code →</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Garvit-7-Agarwal/FetchAI_Project"><img src="assets/projects/02-india-intel-agent.svg?v=1" width="100%" alt="India Intel Agent — multi-agent intelligence platform on Agentverse and ASI:One" /></a><br/><b>Hackathon build</b> · Fetch.ai ACP + LangGraph + Gemini 2.5 Flash · <a href="https://github.com/Garvit-7-Agarwal/FetchAI_Project">code →</a></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/Garvit-7-Agarwal/animal-story-automation"><img src="assets/projects/03-animal-story-studio.svg?v=1" width="100%" alt="Animal Story Studio — zero-budget autonomous YouTube Shorts studio" /></a><br/>FastAPI · SQLite · APScheduler · YouTube Data & Analytics API · <a href="https://github.com/Garvit-7-Agarwal/animal-story-automation">code →</a></td>
+<td width="50%" valign="top"><a href="https://github.com/Garvit-7-Agarwal/Gen-AI-Project"><img src="assets/projects/04-agentic-rag.svg?v=1" width="100%" alt="Agentic AI RAG — self-correcting PDF Q&A with LangChain, Gemini and FAISS" /></a><br/>Python · Streamlit · LangChain · Google Gemini · FAISS · <a href="https://github.com/Garvit-7-Agarwal/Gen-AI-Project">code →</a></td>
+</tr>
 </table>
 
-## 📈 Activity
+Also: [COMPLETE-LANGCHAIN](https://github.com/Garvit-7-Agarwal/COMPLETE-LANGCHAIN), week-by-week CampusX & Mentox AI Bootcamp implementations · [100 Days of Machine Learning](https://github.com/Garvit-7-Agarwal/100-Days-of-Machine-Learning-), EDA, feature engineering, PCA & regression notebooks · [Agentic-AI-Learning-1](https://github.com/Garvit-7-Agarwal/Agentic-AI-Learning-1), LangGraph workflows & prompt chaining · [Hackathon_Project](https://github.com/Garvit-7-Agarwal/Hackathon_Project) in TypeScript.
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-activity-graph.svg" alt="Garvit Agarwal's Contribution Graph" width="100%" />
-</div>
+<img src="assets/divider.svg?v=1" width="100%" />
 
-<div align="center">
-  <h3>Contributions</h3>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake-dark.svg" alt="Snake eating my contributions" />
-  </picture>
-</div>
+<img src="assets/toolkit.svg?v=1" width="100%" alt="Toolkit: Python, C++, TypeScript, LangChain, LangGraph, Gemini API, Fetch.ai uAgents, FAISS, NumPy, Pandas, scikit-learn, OpenCV, FastAPI, Streamlit, Docker, Render, Supabase, Remotion, Three.js." />
+
+<img src="assets/divider.svg?v=1" width="100%" />
+
+<table>
+<tr>
+<td width="50%"><img src="assets/stats/overview.svg?v=1" width="100%" alt="GitHub stats: contributions, commits, merged PRs, repos, stars, streaks" /></td>
+<td width="50%"><img src="assets/stats/languages.svg?v=1" width="100%" alt="Languages by code size" /></td>
+</tr>
+</table>
+
+<img src="assets/stats/activity.svg?v=1" width="100%" alt="Contribution activity, last 90 days" />
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake-dark.svg?v=1" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake.svg?v=1" />
+  <img alt="A snake eating the contribution grid" src="https://raw.githubusercontent.com/Garvit-7-Agarwal/Garvit-7-Agarwal/output/github-snake-dark.svg?v=1" width="100%" />
+</picture>
+
+<p align="right"><sub>Every graphic here is generated by scripts in this repo; stats and snake refresh automatically.</sub></p>
