@@ -19,6 +19,11 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Draw activity graph
+        run: python3 scripts/activity_graph.py ${{ github.repository_owner }} dist/github-activity-graph.svg 60 "Garvit Agarwal"
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - name: Generate contribution snake
         uses: Platane/snk@v3
         with:
@@ -26,11 +31,6 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
-
-      - name: Draw activity graph
-        run: python3 scripts/activity_graph.py ${{ github.repository_owner }} dist/github-activity-graph.svg 60 "Garvit Agarwal"
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Publish to the output branch
         uses: crazy-max/ghaction-github-pages@v4
